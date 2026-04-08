@@ -4,8 +4,8 @@
 # (or via the AWS console) before it can be used by the ALB.
 
 locals {
-  name_prefix    = "${var.project_name}-${var.environment}"
-  has_zone_id    = var.zone_id != ""
+  name_prefix = "${var.project_name}-${var.environment}"
+  has_zone_id = var.zone_id != ""
 }
 
 resource "aws_acm_certificate" "main" {
