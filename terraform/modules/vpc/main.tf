@@ -6,7 +6,7 @@ data "aws_availability_zones" "available" {
 }
 
 locals {
-  az_count = 2
+  az_count    = 2
   name_prefix = "${var.project_name}-${var.environment}"
 }
 

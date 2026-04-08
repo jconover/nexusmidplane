@@ -67,10 +67,10 @@ resource "aws_secretsmanager_secret_version" "db_connection" {
 
   secret_string = jsonencode({
     # Placeholder — update with actual RDS endpoint when provisioned
-    java_datasource_url  = "jdbc:postgresql://db.${local.name_prefix}.internal:5432/nexusdb"
-    dotnet_connection    = "Server=db.${local.name_prefix}.internal;Database=nexusdb;User Id=appuser;Password=${random_password.db_password.result};"
-    username             = "appuser"
-    password             = random_password.db_password.result
+    java_datasource_url = "jdbc:postgresql://db.${local.name_prefix}.internal:5432/nexusdb"
+    dotnet_connection   = "Server=db.${local.name_prefix}.internal;Database=nexusdb;User Id=appuser;Password=${random_password.db_password.result};"
+    username            = "appuser"
+    password            = random_password.db_password.result
   })
 
   lifecycle {

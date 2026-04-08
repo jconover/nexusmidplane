@@ -15,20 +15,20 @@ private_subnet_cidrs = ["10.1.10.0/24", "10.1.11.0/24"]
 
 # ── EC2 ───────────────────────────────────────────────────────────────────────
 
-ec2_linux_instance_type   = "t3.medium"  # ~$30/month
-ec2_windows_instance_type = "t3.medium"  # ~$30/month + Windows license
-key_pair_name             = ""           # Set to your key pair name for emergency access
+ec2_linux_instance_type   = "t3.medium" # ~$30/month
+ec2_windows_instance_type = "t3.medium" # ~$30/month + Windows license
+key_pair_name             = ""          # Set to your key pair name for emergency access
 
 # ── DNS / TLS ─────────────────────────────────────────────────────────────────
 
 domain_name     = "nexusmidplane.example.com"
-route53_zone_id = ""   # REQUIRED: Set to your Route 53 zone ID before applying
+route53_zone_id = "" # REQUIRED: Set to your Route 53 zone ID before applying
 
 # ── VPN ───────────────────────────────────────────────────────────────────────
 
-onprem_public_ip = "0.0.0.0"          # REQUIRED: Replace with actual on-prem IP
-onprem_cidr      = "192.168.0.0/16"   # REQUIRED: Replace with actual on-prem CIDR
+onprem_public_ip = "0.0.0.0"        # REQUIRED: Replace with actual on-prem IP
+onprem_cidr      = "192.168.0.0/16" # REQUIRED: Replace with actual on-prem CIDR
 
 # ── Alerting ──────────────────────────────────────────────────────────────────
 
-alert_email = ""   # REQUIRED: Set to ops/on-call email for production alerts
+alert_email = "" # REQUIRED: Set to ops/on-call email for production alerts

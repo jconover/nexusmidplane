@@ -21,9 +21,9 @@ module "vpc" {
 module "acm" {
   source = "./modules/acm"
 
-  domain_name = var.domain_name
-  zone_id     = var.route53_zone_id
-  environment = var.environment
+  domain_name  = var.domain_name
+  zone_id      = var.route53_zone_id
+  environment  = var.environment
   project_name = var.project_name
 }
 
@@ -69,13 +69,13 @@ module "ec2_windows" {
 module "alb" {
   source = "./modules/alb"
 
-  vpc_id            = module.vpc.vpc_id
-  public_subnet_ids = module.vpc.public_subnet_ids
-  certificate_arn   = module.acm.certificate_arn
-  linux_instance_id = module.ec2_linux.instance_id
+  vpc_id              = module.vpc.vpc_id
+  public_subnet_ids   = module.vpc.public_subnet_ids
+  certificate_arn     = module.acm.certificate_arn
+  linux_instance_id   = module.ec2_linux.instance_id
   windows_instance_id = module.ec2_windows.instance_id
-  environment       = var.environment
-  project_name      = var.project_name
+  environment         = var.environment
+  project_name        = var.project_name
 }
 
 # ── CloudWatch ────────────────────────────────────────────────────────────────

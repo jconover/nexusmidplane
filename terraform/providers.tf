@@ -18,10 +18,10 @@ provider "aws" {
 
   default_tags {
     tags = {
-      project    = "nexusmidplane"
+      project     = "nexusmidplane"
       environment = var.environment
-      owner      = var.owner
-      managed_by = "terraform"
+      owner       = var.owner
+      managed_by  = "terraform"
     }
   }
 }
